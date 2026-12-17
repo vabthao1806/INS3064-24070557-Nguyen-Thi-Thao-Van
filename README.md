@@ -1,1 +1,15 @@
-# Nguyen-Thi-Thao-Van-24070557-INS3064-Homework
+- Week 01 - Homework 01 - Portfolio: https://youtu.be/O3dmDUok_SU
+- Week 02 - Homework 02 - Grade Calculator: https://youtu.be/bn6mmyx0F-Y
+- Week 03 - Homework 03 - Register / Survey: https://youtu.be/i611j4ehSXo
+- Week 04 - Homework 04 - University DB: https://youtu.be/WsjlOcvqGWo
+- Week 05 - Homework 05: https://youtu.be/rJuyiKsA3KM
+- Week 06 - Homework 06: https://youtu.be/g27QQmTdRoA
+- Week 07 - Homework 07: https://youtu.be/s52vkizfLXc
+- Week 08 - Homework 08: https://youtu.be/DNII0yOAgrk
+- Week 09 - Homework 09: https://youtu.be/9YOfEKQLi1Q
+- Week 10 - Homework 10: https://youtu.be/TuMpdepmA5Y
+- Week 11 - Homework 11 - MVC Contact Manager: [Watch Video](DAN_LINK_WEEK_11)
+- Week 12 - Homework 12 - MVC Product App: [Watch Video](DAN_LINK_WEEK_12)
+- Week 13 - Homework 13 - Auth (Cookies & Sessions): [Watch Video](DAN_LINK_WEEK_13)
+- Week 14 - Homework 14 - Security Hardening: [Watch Video](DAN_LINK_WEEK_14)
+- Week 15 - Homework 15 - jQuery & AJAX: [Watch Video](DAN_LINK_WEEK_15)
