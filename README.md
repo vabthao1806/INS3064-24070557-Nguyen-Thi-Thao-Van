@@ -8,8 +8,8 @@
 - Week 08 - Homework 08: https://youtu.be/DNII0yOAgrk
 - Week 09 - Homework 09: https://youtu.be/9YOfEKQLi1Q
 - Week 10 - Homework 10: https://youtu.be/TuMpdepmA5Y
-- Week 11 - Homework 11: 
-- Week 12 - Homework 12: 
-- Week 13 - Homework 13: 
-- Week 14 - Homework 14:
-- Week 15 - Homework 15:
+- Week 11 - Homework 11: https://youtu.be/qCrNaagKEqE
+- Week 12 - Homework 12: https://youtu.be/KHHRlC-qKYU
+- Week 13 - Homework 13: https://youtu.be/nqWRvSBUKvY
+- Week 14 - Homework 14: https://youtu.be/j5PoDpzOZ98
+- Week 15 - Homework 15: https://youtu.be/Olzk8k4k2bo
