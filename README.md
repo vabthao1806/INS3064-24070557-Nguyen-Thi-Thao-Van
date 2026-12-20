@@ -1,7 +1,7 @@
-Class: INS3064
-GitHub: https://github.com/vabthao1806/INS3064-24070557-
-YouTube playlist: https://youtube.com/playlist?list=PLd1NyG061EN8&si=noKKW3rk2X06Ko0e
-	
+- Class: INS3064
+- GitHub: https://github.com/vabthao1806/INS3064-24070557-
+- YouTube playlist: https://youtube.com/playlist?list=PLd1NyG061EN8&si=noKKW3rk2X06Ko0e
+
 - Week 01 - Homework 01: https://youtu.be/O3dmDUok_SU
 - Week 02 - Homework 02: https://youtu.be/bn6mmyx0F-Y
 - Week 03 - Homework 03: https://youtu.be/i611j4ehSXo
