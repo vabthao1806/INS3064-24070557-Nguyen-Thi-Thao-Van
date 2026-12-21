@@ -1,3 +1,4 @@
+- Name: Nguyễn Thị Thảo Vân
 - Class: INS3064
 - GitHub: https://github.com/vabthao1806/INS3064-24070557-
 - YouTube playlist: https://youtube.com/playlist?list=PLd1NyG061EN8&si=noKKW3rk2X06Ko0e
